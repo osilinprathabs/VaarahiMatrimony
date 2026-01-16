@@ -1,0 +1,50 @@
+# Log files
+*.log
+error_log
+logs/
+application/logs/
+adminPanel/logs/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database files
+*.sql
+*.sqlite
+*.db
+
+# Vendor directories (if not using Composer properly)
+/vendor/
+
+# Configuration files with sensitive data
+config/database.php
+application/config/database.php
+
+# Cache files
+cache/
+application/cache/
+
+# Uploaded files
+uploads/
+assets/uploads/
+
+# Session files
+sessions/
