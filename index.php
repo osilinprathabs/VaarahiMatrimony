@@ -1,5 +1,8 @@
 <?php
-ini_set('error_reporting', E_ALL & ~E_DEPRECATED);
+// Suppress PHP 8.2 deprecation warnings for CodeIgniter 3.x compatibility
+error_reporting(E_ALL & ~E_DEPRECATED & ~E_STRICT & ~E_WARNING);
+ini_set('display_errors', 0);
+ini_set('display_startup_errors', 0);
 
 /**
  * CodeIgniter
@@ -55,7 +58,7 @@ ini_set('error_reporting', E_ALL & ~E_DEPRECATED);
  *
  * NOTE: If you change these, also change the error_reporting() code below
  */
-	define('ENVIRONMENT', isset($_SERVER['CI_ENV']) ? $_SERVER['CI_ENV'] : 'development');
+	define('ENVIRONMENT', isset($_SERVER['CI_ENV']) ? $_SERVER['CI_ENV'] : 'production');
 
 /*
  *---------------------------------------------------------------
@@ -65,11 +68,10 @@ ini_set('error_reporting', E_ALL & ~E_DEPRECATED);
  * Different environments will require different levels of error reporting.
  * By default development will show errors but testing and live will hide them.
  */
-	switch (ENVIRONMENT)
+switch (ENVIRONMENT)
 {
 	case 'development':
-		// Suppress PHP 8.2 deprecation warnings for older CodeIgniter compatibility
-		error_reporting(E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED & ~E_STRICT);
+		error_reporting(-1);
 		ini_set('display_errors', 1);
 	break;
 

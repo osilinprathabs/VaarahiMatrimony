@@ -28,11 +28,8 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 // $config['base_url'] .= "://".$_SERVER['HTTP_HOST'];
 // $config['base_url'] .= str_replace(basename($_SERVER['SCRIPT_NAME']),"",$_SERVER['SCRIPT_NAME']);
 
-// Auto-detect base URL with full path
-$config['base_url'] = ((isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == "on") ? "https" : "http");
-$config['base_url'] .= "://".$_SERVER['HTTP_HOST'];
-$config['base_url'] .= str_replace(basename($_SERVER['SCRIPT_NAME']),"",$_SERVER['SCRIPT_NAME']);
-//$config['base_url'] = 'http://localhost/VaarahiMatrimony/matrimony/';
+$config['base_url'] = 'http://localhost/VaarahiMatrimony/matrimony/';
+//$config['base_url'] = 'http://localhost/matrimony/';
 /*
 |--------------------------------------------------------------------------
 | Index File
@@ -108,7 +105,7 @@ $config['charset'] = 'UTF-8';
 | setting this variable to TRUE (boolean).  See the user guide for details.
 |
 */
-	$config['enable_hooks'] = FALSE;
+$config['enable_hooks'] = FALSE;
 
 /*
 |--------------------------------------------------------------------------
@@ -145,7 +142,7 @@ $config['subclass_prefix'] = 'REST_';
 |	autoloading (application/config/autoload.php)
 */
 //$config['composer_autoload'] = FALSE;
-    $config['base_url'] = 'http://localhost/VaarahiMatrimony/matrimony/';
+    $config['composer_autoload'] = 'vendor/autoload.php';
 
 /*
 |--------------------------------------------------------------------------

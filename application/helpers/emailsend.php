@@ -1,11 +1,11 @@
 <?php
 $servername = "localhost";
-$username = "root";
+$username = "dakshinakamma_mat";
 
-$password = "";
+$password = "dakshinakamma_mat";
 
 // Database Connection Code
-$conn = new mysqli($servername, $username, $password, "vaarahi_matrimony");
+$conn = new mysqli($servername, $username, $password, "dakshinakamma_matrimony");
 
 // Check connection
 if ($conn->connect_error) {
@@ -13,7 +13,7 @@ if ($conn->connect_error) {
 }
 
 // Verify if the database exists
-if (!$conn->select_db("vaarahi_matrimony")) {
+if (!$conn->select_db("dakshinakamma_matrimony")) {
     die("Database does not exist: " . $conn->error);
 }
 
@@ -23,7 +23,7 @@ $result = $conn->query($sql);
 if ($result) {
     if ($result->num_rows > 0) {
         while ($row = $result->fetch_assoc()) {
-            $fromEmail = "info@srisubamangalyam.com";
+            $fromEmail = "sivaraj201199@gmail.com";
             $toEmail = $row['emailid'];
 
             $subject = 'Matrimony'; // subject

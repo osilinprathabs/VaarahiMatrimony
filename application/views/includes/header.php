@@ -6,13 +6,13 @@
  <meta http-equiv="X-UA-Compatible" content="IE=edge">
  <meta name="keywords" content="HTML5 Template" />
  <meta http-equiv=Content-Type content="text/html; charset=utf-8">
- <meta name="description" content="Vaarahi Matrimony" />
- <meta name="author" content="Vaarahi Matrimony" />
+ <meta name="description" content="Dakshinakamma Matrimony" />
+ <meta name="author" content="https://www.dakshinakannamatrimony.com/" />
  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
- <title>Vaarahi Matrimony</title>
+ <title>Dakshinakamma Matrimony</title>
 
  <!-- favicon icon -->
- <link rel="shortcut icon" href="<?php echo base_url();?>assets/images/favicon.png" />
+ <link rel="shortcut icon" href="<?php echo base_url();?>assets/images/logo/logo.png" />
 
  <!-- bootstrap -->
  <link rel="stylesheet" type="text/css" href="<?php echo base_url();?>assets/css/bootstrap.min.css"/>
@@ -109,7 +109,7 @@
        <div>
         <!-- site-branding -->
         <div class="site-branding">
-         <a class="home-link" href="#" title="Vaarahi Matrimony" rel="home">
+         <a class="home-link" href="#" title="wedco" rel="home">
           <img id="logo-dark" class="img-center img-fluid" src="<?php echo base_url();?>assets/images/logo/matrimony.png" alt="logo-img">
          </a>
         </div><!-- site-branding end -->

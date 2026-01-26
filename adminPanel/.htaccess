@@ -1,0 +1,28 @@
+# Allow directory access
+Options -Indexes
+DirectoryIndex index.php index.html
+
+# Allow access to all
+<IfModule mod_authz_core.c>
+    Require all granted
+</IfModule>
+
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Allow from all
+</IfModule>
+
+# Enable Rewrite Engine for clean URLs
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Allow direct access to files and directories
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    
+    # Exclude certain directories and files from rewriting
+    RewriteCond $1 !^(index\.php|assets|upload|uploads|images|css|js|robots\.txt|favicon\.ico|connection\.php)
+    
+    # Redirect everything else to index.php
+    RewriteRule ^(.*)$ index.php?/$1 [L,QSA]
+</IfModule>
