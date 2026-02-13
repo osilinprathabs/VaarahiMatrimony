@@ -268,7 +268,7 @@ select.list-dt:focus {
         </div>
         
         <div class="col-md-12">
-           <h6 style="margin-top: 24px;color: #5b5d64;font-weight: 400;"> New to Dream Matrimony ? <a href="<?php echo base_url();?>register" style="color: #c1097a;font-weight: 600;"> Register Free</a></h6> 
+           <h6 style="margin-top: 24px;color: #5b5d64;font-weight: 400;"> New to Vaarahi Matrimony ? <a href="<?php echo base_url();?>register" style="color: #c1097a;font-weight: 600;"> Register Free</a></h6> 
         </div>
                      
                  </div>

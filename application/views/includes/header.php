@@ -6,10 +6,10 @@
  <meta http-equiv="X-UA-Compatible" content="IE=edge">
  <meta name="keywords" content="HTML5 Template" />
  <meta http-equiv=Content-Type content="text/html; charset=utf-8">
- <meta name="description" content="Dakshinakamma Matrimony" />
- <meta name="author" content="https://www.dakshinakannamatrimony.com/" />
+ <meta name="description" content="Vaarahi Matrimony" />
+ <meta name="author" content="https://www.vaarahimatrimony.com/" />
  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
- <title>Dakshinakamma Matrimony</title>
+ <title>Vaarahi Matrimony</title>
 
  <!-- favicon icon -->
  <link rel="shortcut icon" href="<?php echo base_url();?>assets/images/logo/logo.png" />
@@ -84,7 +84,7 @@
       {?>
        <a href="#" style="float: left;color:white;">Welcome!&nbsp;&nbsp;<?php echo $this->session->userdata('name');?></a>
        <?php }?>
-       &nbsp;ஸ்ரீ ரேணுகாதேவி  அம்மன் துணை
+       &nbsp;ஸ்ரீ வாராஹி அம்மன் துணை
 <?php  if($this->session->userdata('is_logged_in')!='')
       {?>
  

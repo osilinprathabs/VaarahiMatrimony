@@ -44,7 +44,7 @@
                                             <!-- section title -->
                                             <div class="section-title without-seperator">
                                                 <div class="title-header">
-                                                    <h5>Dakshinakamma Matrimony</h5>
+                                                    <h5>Vaarahi Matrimony</h5>
                                                     <h2 class="title">It’s Your Turn</h2>
                                                 </div>
                                             </div><!-- section title end -->

@@ -1,11 +1,11 @@
 <?php
 $servername = "localhost";
-$username = "dakshinakamma_mat";
+$username = "vaarahi_mat";
 
-$password = "dakshinakamma_mat";
+$password = "vaarahi_mat";
 
 // Database Connection Code
-$conn = new mysqli($servername, $username, $password, "dakshinakamma_matrimony");
+$conn = new mysqli($servername, $username, $password, "vaarahi_matrimony");
 
 // Check connection
 if ($conn->connect_error) {
@@ -13,7 +13,7 @@ if ($conn->connect_error) {
 }
 
 // Verify if the database exists
-if (!$conn->select_db("dakshinakamma_matrimony")) {
+if (!$conn->select_db("vaarahi_matrimony")) {
     die("Database does not exist: " . $conn->error);
 }
 

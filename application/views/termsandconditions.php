@@ -15,17 +15,17 @@
 <section class="about-txt" style="background-image: url(assets/images/logo/premium-services-bg.jpg);padding-bottom: 50px;padding-top: 50px;">
     <div class="container">
         <h3>Terms and conditions of use Introduction</h3>
-        <p>1. These terms and conditions shall govern your use of our website www.dreammatrimony.com and Dream Matrimony App in Google play store.</p>
-        <p>1.1. By using our website and Dream Matrimony App, you accept these terms and conditions in full; accordingly, if you disagree with these terms and conditions or any part of these terms and conditions, you must not use our website and Dream Matrimony App.</p>
-        <p>1.2. If you [register with our website or Dream Matrimony App, submit any material to our website or Dream Matrimony App or use any of our website services], we will ask you to expressly agree to these terms and conditions. 1.3. You must be at least [18] years of age to use our website and Dream Matrimony App; by using our website or Dream Matrimony App or agreeing to these terms and conditions, you warrant and represent to us that you are at least [18] years of age.</p>
+        <p>1. These terms and conditions shall govern your use of our website www.vaarahimatrimony.com and Vaarahi Matrimony App in Google play store.</p>
+        <p>1.1. By using our website and Vaarahi Matrimony App, you accept these terms and conditions in full; accordingly, if you disagree with these terms and conditions or any part of these terms and conditions, you must not use our website and Vaarahi Matrimony App.</p>
+        <p>1.2. If you [register with our website or Vaarahi Matrimony App, submit any material to our website or Vaarahi Matrimony App or use any of our website services], we will ask you to expressly agree to these terms and conditions. 1.3. You must be at least [18] years of age to use our website and Vaarahi Matrimony App; by using our website or Vaarahi Matrimony App or agreeing to these terms and conditions, you warrant and represent to us that you are at least [18] years of age.</p>
         <p>1.4. Our website uses cookies; by using our website or agreeing to these terms and conditions, you consent to our use of cookies in accordance with the terms of our [privacy and cookies policy].</p>
-        <h3>2. Licence to use website and Dream Matrimony App</h3>
+        <h3>2. Licence to use website and Vaarahi Matrimony App</h3>
         <p>2.1. You may:</p>
         <li>(a) view pages from our website in a web browser;</li>
         <li>(b) download pages from our website for caching in a web browser;</li>
         <li>(c) print pages from our website</li>
         <li>(d) [stream audio and video files from our website];</li>
-        <li>(e) [use [www.dreammatrimony.com] by means of a web browser], subject to the other provisions of these terms and conditions.</li>
+        <li>(e) [use [www.vaarahimatrimony.com] by means of a web browser], subject to the other provisions of these terms and conditions.</li>
         <p>2.2. Except as expressly permitted BY THE provisions of these terms and conditions, you must not download any material from our website or save any such material to your computer.</p>
         <p>2.3. You may only use our website for [your own personal], and you must not use our website for any other purposes.</p>
         <p>2.4. Except as expressly permitted by these terms and conditions, youmust not edit or otherwise modify any material on our website.</p>

@@ -188,11 +188,25 @@
     <div class="row">
     <div class="col-lg-7">
       <div class="wel-txt">
-      <h3>Welcome to Dakshinakamma Matrimony !</h3>
-      <p>வணக்கம்.தங்கள் வருகைக்கு மகிழ்ச்சி.</p>
-      <p>உலகெங்கும் வாழும் தமிழ் மக்களின் வரன் தேடும் முயற்சிகளை ஒரே வலைத்தளத்திற்குள் கொண்டுவந்து ,சொர்க்கத்தில் நிச்சயிக்கப்படும் உயரிய திருமண பந்தத்தை சுலபமாக தேர்ந்தெடுக்க உதவுவதே நமது மேட்ரிமோனியின் உன்னத நோக்கம்.</p>
-      <p>ஸ்ரீ ரேணுகாதேவி  அம்மன் அருளால் இணை தேடி இங்கு வந்திருக்கும் அனைவருக்கும் சிறந்த இல்வாழ்க்கை துணை அமைய வாழ்த்துக்கள்.</p>
-      
+ <h3>Welcome to Vaarahi Matrimony !</h3>
+
+<p>வணக்கம். தங்கள் வருகைக்கு மனமார்ந்த மகிழ்ச்சி.</p>
+
+<p>
+உலகெங்கும் வாழும் தமிழ் மக்களின் வரன் தேடும் முயற்சிகளை
+ஒரே நம்பகமான வலைத்தளத்தின் மூலம் ஒன்றிணைத்து,
+சொர்க்கத்தில் நிச்சயிக்கப்படும் உயரிய திருமண பந்தத்தை
+எளிதாகவும் தெளிவாகவும் தேர்ந்தெடுக்க உதவுவதே
+<strong>வாராஹி மேட்ரிமோனி</strong>யின் உன்னத நோக்கமாகும்.
+</p>
+
+<p>
+ஸ்ரீ வாராஹி அம்மனின் பரிபூரண அருளால்,
+இணை தேடி இங்கு வந்திருக்கும் அனைவருக்கும்
+அன்பும் அமைதியும் நிறைந்த சிறந்த இல்வாழ்க்கை துணை
+அமைய எங்கள் மனமார்ந்த வாழ்த்துக்கள்.
+</p>
+
       <!--<a class="ttm-btn ttm-btn-size-md ttm-btn-shape-rounded ttm-btn-style-border ttm-icon-btn-right ttm-btn-color-darkgrey mt-20 mr-20" href="about-us.html" title="" tabindex="0">Read More<i class="fa fa-arrow-right"></i>-->
       <!--</a>-->
       </div>
@@ -333,7 +347,7 @@
         <div class="row ttm-vertical_sep">
         <div class="col-md-3"></div>
         <div class="col-md-6">
-          <h3>What Makes Dakshinakamma Matrimony Special?</h3>
+          <h3>What Makes Vaarahi Matrimony Special?</h3>
           <p>Our technology and people ensure complete support to help you and find your partner.</p>
         </div>
         <div class="col-md-3"></div>
@@ -514,7 +528,7 @@
               <h5>100% Privacy</h5>
               </div>
               <div class="featured-desc">
-              <p>Dakshinakamma Matrimony website provides you a 100% secure platform to meet your life partner</p>
+              <p>Vaarahi Matrimony website provides you a 100% secure platform to meet your life partner</p>
               </div>
             </div>
             </div><!--featured-icon-box end-->
@@ -561,7 +575,13 @@
         <div class="section-title">
         <div class="title-header">
           <h5 style="color: #fff;">எங்களை பற்றி!</h5>
-          <p>ஸ்ரீ ரேணுகாதேவி  அம்மன் திருவருளால் இங்கு பதியப்படும் அனைத்து ஜாதகர்களுக்கும் மிகப்பொருத்தமான வரன்களை தேர்வு செய்ய எங்களால் முடிந்தவரை உதவுகிறோம். இங்கு பதிவு கட்டணங்களை தவிர வேற எந்த வித புரோக்கர் கமிஷனும் நாங்கள் வாங்குவதில்லை .</p>
+<p>
+ஸ்ரீ வாராஹி அம்மனின் திருவருளால், இங்கு பதிவு செய்யப்படும் அனைத்து ஜாதகங்களுக்கும்
+மிகச் சிறந்ததும், முழுமையான பொருத்தமுடையதுமான வரன்களைத் தேர்வு செய்ய
+எங்களால் முடிந்தவரை நேர்மையுடன் உதவுகிறோம்.
+இங்கு பதிவு கட்டணங்களைத் தவிர, வேறு எந்த விதமான
+புரோக்கர் கமிஷனும் நாங்கள் வசூலிப்பதில்லை.
+</p>
         </div>
         </div>
         <a class="ttm-btn ttm-btn-size-md ttm-btn-shape-rounded ttm-btn-style-border ttm-icon-btn-right ttm-btn-color-white" href="#">View details</a>

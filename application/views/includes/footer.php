@@ -6,7 +6,7 @@
     <div class="row">
      <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 widget-area">
       <div class="widget widget_text  clearfix">
-       <h3 class="widget-title">About Dakshinakamma Matrimony</h3>
+       <h3 class="widget-title">About Vaarahi Matrimony</h3>
        <div class="textwidget widget-text">We’ve delivered fabulous wedding event experiences over the last two decades and are now poised to chart out a whole new growth story. We hosted for reputed company<br><br>
        </div>
        <div class="social-icons circle social-hover">
@@ -66,7 +66,7 @@
     <div class="row copyright">
      <div class="col-md-12">
       <div class="text-center">
-       <span>Copyright © <?php echo date('Y');?>.&nbsp;All rights reserved by &nbsp;<a href="#" target="_blank">Dakshinakamma Matrimony - </a> Designed By : Digital Cloudies</span>
+       <span>Copyright © <?php echo date('Y');?>.&nbsp;All rights reserved by &nbsp;<a href="#" target="_blank">Vaarahi Matrimony - </a> Designed By : Osilin Prathab</span>
       </div>
      </div>
     </div>

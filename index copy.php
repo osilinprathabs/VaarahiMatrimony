@@ -11,7 +11,7 @@ if (php_sapi_name() !== 'cli') {
     <!DOCTYPE html>
     <html>
     <head>
-        <title>Vaarahi222 Matrimony</title>
+        <title>Vaarahi Matrimony</title>
         <style>
             body { font-family: Arial, sans-serif; padding: 40px; background: #f5f5f5; }
             .container { max-width: 800px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
